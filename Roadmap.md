@@ -17,13 +17,13 @@ This page is susceptible to changes.
 ## Error Handling
 - [ ] Show a notification to inform the user when no images can be displayed.
 
+## Improvement
+- [ ] Refactor the image loading logic in PokemonImageLoader to make it more reliable and reusable.
+
 ## Feature
 - [ ] Allow users to provide their own images
 - [ ] Play a sound effect when a Pokémon is tapped?
 - [ ] Provide the user with the ability to install additional image packs (e.g., Pokémon, Naruto, Barbie)?
-
-## Improvement
-- [ ] Refactor the image loading logic in PokemonImageLoader to make it more reliable and reusable.
 
 ## Publish 
 - [ ] Update README.md with up-to-date information 
