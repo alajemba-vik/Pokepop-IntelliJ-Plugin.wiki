@@ -10,9 +10,9 @@ This page is susceptible to changes.
   - [x] Add a timer to control the delay between image displays.
 
 ## Settings
-- [ ] Add Settings for Timing
-  - [ ] Display Duration: How long each image stays on the screen.
-  - [ ] Time Gap: The delay between each image display.
+- [x] Add Settings for Timing
+  - [x] Display Duration: How long each image stays on the screen.
+  - [x] Time Gap: The delay between each image display.
  
 ## Error Handling
 - [ ] Show a notification to inform the user when no images can be displayed.
