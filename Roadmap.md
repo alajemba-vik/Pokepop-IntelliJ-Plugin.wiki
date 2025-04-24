@@ -25,6 +25,7 @@ This page is susceptible to changes.
 - [ ] Allow users to provide their own images
 - [ ] Play a sound effect when a Pokémon is tapped?
 - [ ] Provide the user with the ability to install additional image packs (e.g., Pokémon, Naruto, Barbie)?
+- [ ] Provide feature to learn user's coding habits and display Pokémon based on this
 
 ## Publish 
 - [ ] Update README.md with up-to-date information 
