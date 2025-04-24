@@ -15,7 +15,7 @@ This page is susceptible to changes.
   - [x] Time Gap: The delay between each image display.
  
 ## Error Handling
-- [ ] Show a notification to inform the user when no images can be displayed.
+- [x] Show a notification to inform the user when no images can be displayed.
 
 ## Improvement
 - [ ] Refactor the image loading logic in PokemonImageLoader to make it more reliable and reusable.
