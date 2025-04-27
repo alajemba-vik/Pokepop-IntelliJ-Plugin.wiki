@@ -28,5 +28,5 @@ This page is susceptible to changes.
 - [ ] Provide feature to learn user's coding habits and display Pokémon based on this
 
 ## Publish 
-- [ ] Update README.md with up-to-date information 
+- [x] Update README.md with up-to-date information 
 - [ ] Publish the plugin on the marketplace 
