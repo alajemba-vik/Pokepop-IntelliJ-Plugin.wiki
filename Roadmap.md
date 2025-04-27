@@ -21,7 +21,7 @@ This page is susceptible to changes.
 - [ ] Refactor the image loading logic in PokemonImageLoader to make it more reliable and reusable.
 
 ## Feature
-- [ ] Allow users to customize timing
+- [x] Allow users to customize timing
 - [ ] Allow users to provide their own images
 - [ ] Play a sound effect when a Pokémon is tapped?
 - [ ] Provide the user with the ability to install additional image packs (e.g., Pokémon, Naruto, Barbie)?
